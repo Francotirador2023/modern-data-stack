@@ -1,0 +1,21 @@
+# Airflow logs and temp files
+logs/
+airflow-webserver.pid
+airflow.db
+airflow.cfg
+webserver_config.py
+
+# Docker volumes
+metabase-data/
+
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# dBT targets
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/logs/
